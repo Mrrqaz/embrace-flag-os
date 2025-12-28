@@ -1,0 +1,70 @@
+# ========================================
+# Embrace Flag Brain - Security Configuration
+# ========================================
+# This .gitignore protects sensitive business data,
+# API keys, and client information while keeping
+# directives and context in version control.
+
+# === EXECUTION SCRIPTS (May contain API keys) ===
+executions/**/*.py
+executions/**/*.sh
+!executions/README.md
+!executions/requirements.txt
+
+# === OUTPUTS (Generated files, client deliverables) ===
+outputs/**/*
+!outputs/.gitkeep
+!outputs/*/.gitkeep
+
+# === SENSITIVE DATA ===
+data/client-data/**/*
+data/inventory/*.csv
+data/suppliers/*.json
+data/influencers/*.csv
+data/product-specs/*.json
+!data/*/.gitkeep
+
+# === CREDENTIALS & SECRETS ===
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# === NODE ===
+node_modules/
+npm-debug.log
+yarn-error.log
+.npm
+.yarn
+
+# === IDE & OS ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === TEMPORARY FILES ===
+*.tmp
+*.temp
+*.log
+*.cache
+
+# === API RESPONSE DUMPS ===
+*.response.json
+api_test_*.json
